@@ -2,6 +2,8 @@
 
 A comprehensive collection of socket programming examples demonstrating TCP and UDP communication patterns in Python.
 
+![Socket Programming Examples preview](./preview.png)
+
 ## Files Overview
 
 ### TCP Examples
